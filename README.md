@@ -12,6 +12,19 @@
   <img src="https://img.shields.io/badge/Focus-Web%20Development-8B5CF6?style=for-the-badge"/>
 </p>
 
+
+<p align="center">
+  <a href="https://www.tiktok.com/@kionesu">
+    <img src="https://img.shields.io/badge/TikTok-@kionesu-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
+  </a>
+  <a href="https://discord.com">
+    <img src="https://img.shields.io/badge/Discord-kionesul-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  </a>
+  <a href="https://osu.ppy.sh/users/14973881">
+    <img src="https://img.shields.io/badge/osu!-Kionesu-FF66AA?style=for-the-badge&logo=osu&logoColor=white"/>
+  </a>
+</p>
+
 ---
 
 ## 👾 About Me
