@@ -18,11 +18,10 @@
 
 ```js
 const kionesu = {
-    interests: ["Web Development", "Linux", "UI/UX"],
+    interests: ["Web Development", "Linux", "Windows", "UI/UX"],
     currentlyLearning: ["React", "Next.js", "Tailwind CSS"],
-    environment: ["CachyOS", "Niri"],
+    environment: ["CachyOS", "Niri", "Windows"],
     hobbies: ["Coding", "Gaming", "Design"],
-    motto: "Build. Experiment. Improve."
 };
 ```
 
@@ -45,18 +44,11 @@ const kionesu = {
   <img src="https://streak-stats.demolab.com?user=kionesu&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=818CF8&currStreakLabel=A78BFA"/>
 </p>
 
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kionesu/kionesu/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</p>
-
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:09090f&height=100&section=footer"/>
 </p>
 
 <p align="center">
-  <i>「 Still learning. Still creating. 」</i>
+  <i>「 Play osu pls !」</i>
 </p>
